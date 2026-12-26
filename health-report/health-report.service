@@ -1,0 +1,16 @@
+[Unit]
+Description=Regenerate machine health report
+
+[Service]
+Type=oneshot
+TimeoutStartSec=90
+Nice=10
+IOSchedulingClass=idle
+ExecStart=%h/.local/share/health-report/report.py
+# 按需打开（本机没有的取数就别配，脚本会降级成 "?" 而不是崩）：
+#Environment=HR_LABEL=客厅小主机
+#Environment=HR_STATE=%h/.local/state
+#Environment=HR_OUT=%h/public
+#Environment=HR_DOCTOR=%h/tools/doctor.sh
+#Environment=HR_DISK=/dev/sda
+#Environment=HR_WATCH=Downloads/*.iso

@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh health report every 6 hours
+
+[Timer]
+OnBootSec=5min
+OnCalendar=*-*-* 00/6:35:00
+RandomizedDelaySec=10min
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

@@ -1,5 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/sh
-# statusd v2 — 双网靶（ZTE .11 / GAOKE 8.66 任一活=活）
+# statusd v2 — 双网靶：主网/备用网任一有应即算活（靶地址按你的网络填）
 P=/data/data/com.termux/files/usr; export PATH="$P/bin:$PATH" HOME=/data/data/com.termux/files/home
 OUT="$HOME/status.json"; PID="$HOME/.statusd.pid"
 [ -f "$PID" ] && kill -0 "$(cat "$PID")" 2>/dev/null && exit 0

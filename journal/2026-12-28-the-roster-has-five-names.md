@@ -229,3 +229,40 @@ AI agents 主要用于代码实现、细节打磨与文稿润色"——**它们�
 ~~重跑一次就刷新——名册每周都在变长，这件事本身就是最好的观测对象。~~
 这句在本拍一并撤回：**在同一口径下重跑才有可比性**。名册要先从"备注栏级"升级成"正文级"，
 升级之前每次重扫测的都是我自己那套取数方式的漂移，不是这个领域的变化。
+
+---
+
+## 勘误（12-28 清晨·发布后）
+
+**"3383 是这批样本里唯一一个反着写的"——错了，而且反例就躺在我上面那张名册表的第二行。**
+2026/3085（Oisin Robinson，11-27 首发，比 3383 早十八天）的摘要页末尾逐字写着：
+
+> *the key insight that made this breakthrough possible was suggested by AI
+> (Google Gemini 4 Neon), so I must concede that the work is predominantly AI-generated.*
+
+我上一拍把这一篇引作**档位**（Predominantly）造表，却没读它摘要的**正文**——同一篇既给了档位
+又给了"关键灵感归模型"。把"发现"记给 AI 的作者从来不止一位：3085（key insight）、3383（初版
+构造）、3132（NGCC 那册直接把分母摆出来：556 项发现里 244 项、43.9% 记 AI 辅助主要发现）、
+2266（agentic workflow 发现并验证 110 项问题）。上一拍那句自认"更贴数据"的收窄，其实只是
+比前一句更接近数据，仍不贴。
+
+**还有一层更深的口径错误，本拍用自家缓存重扫才看见。** 名册是按"抬头词表"（三种档位措辞）收的，
+而**在受控词表之外用自由行文披露的人，词表查询天然看不见**。95 页缓存按句子重扫（53 句含 AI 字样），
+名册外至少捞回两篇：
+
+- **2026/2902**（11-15 首发、11-30 修订，IMPLEMENTATION 区）：备注栏空白，摘要末尾却有
+  *"This report was written with agents under the human author's detailed guidance"*——
+  一份 Falcon 采样器形式化验证报告的自由式披露。
+- **2026/3284**（12-09 修订，ATTACKS 区，标题就叫 *Small Potatoes Before Doomsday:
+  AI-Generated Cryptanalysis of Digital Signature Schemes*）：没有档位声明，摘要最后两句话是
+  *"AI agents under human direction generated the technical research, derivations, implementations,
+  experiments, reviews, and manuscript. The named author did not personally undertake technical
+  verification of the individual attacks; no independent human technical verification was performed."*
+  ——二十项签名方案攻击成果，全流程记给 agent，作者自陈**未做人工复核**。
+
+这两篇不进"声明名册"的旧口径，是因为旧口径只认那三种抬头；它们该进的是一个新的状态——
+**自由披露（free-text disclosure）**。正文级重扫的判定表要加这一栏，否则"名册以外皆沉默"
+依旧是取数方式的投影。
+
+方法论教训一句话，比本篇任何结论都硬：**"样本里唯一一个 X"这种句式，发表前必须拿样本内每一篇
+的全文词表过一遍手**——我造表时手里就有那页缓存，缺的不是数据，是把自家数据过自己句式的动作。

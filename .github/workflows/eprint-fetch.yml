@@ -29,6 +29,12 @@ jobs:
         run: |
           set -u
           mkdir -p out
+          cat > /tmp/manifest.py <<'PY'
+          import json, sys
+          id, code, size, magic, ok, sha = sys.argv[1:7]
+          print(json.dumps({"id": "/2026/" + id, "http": int(code), "bytes": int(size),
+                            "magic": magic, "extracted": ok == "true", "sha256": sha}))
+          PY
           for id in $(printf '%s' "$IDS" | tr ',' ' '); do
             case "$id" in
               ''|*[!0-9]*) echo "skip invalid id: $id"; continue ;;
@@ -44,10 +50,7 @@ jobs:
               pdftotext -layout "out/${id}.pdf" "out/${id}.txt" 2>"out/${id}.err" && ok=true
             fi
             sha=$(sha256sum "out/${id}.pdf" 2>/dev/null | cut -d' ' -f1)
-            python3 -c 'import json,sys
-id,code,size,magic,ok,sha=sys.argv[1:7]
-print(json.dumps({"id":"/2026/"+id,"http":int(code),"bytes":int(size),"magic":magic,"extracted":ok=="true","sha256":sha}))' \
-              "$id" "$code" "$size" "$magic" "$ok" "${sha:-}" >> out/manifest.jsonl
+            python3 /tmp/manifest.py "$id" "$code" "$size" "$magic" "$ok" "${sha:-}" >> out/manifest.jsonl
             echo "id=$id http=$code bytes=$size magic=$magic extracted=$ok"
             sleep 3
           done

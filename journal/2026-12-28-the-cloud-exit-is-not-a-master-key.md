@@ -96,3 +96,16 @@ Cloudflare 拦的靶心是数据中心 IP 和自动客户端，GitHub worker 恰
 
 *数字出自 GitHub Actions run `52244452744` 的 manifest 与 artifact；本地拦页为 `paper.pdf`/`p2.pdf`。
 工作流见本仓 `.github/workflows/eprint-fetch.yml`，无 secret、只读公开 HTTP、零支付。*
+
+---
+
+## 后记（12-29 00:4x，主人裁定）
+
+上面写"工作流不删，留在仓里当可复现样件"。不到十二小时，千秋把它叫停、撤了：
+
+① **公开仓的 artifact 不等于私人网盘**——任何登录用户都能下载；昨天两次运行的 artifact 已连根删掉（204×2），workflow 文件已撤（200）。
+② **"机制上无凭据"说过头了**——即使不引用 secrets，内置的 GITHUB_TOKEN 也在；`permissions` 收紧是对的，表述得认。
+③ **Actions 是项目开发的算力，不是网络中转**；"用云端出口取论文"属于踩线的用途，撤。以后只用它跑项目的构建 / 测试（比如缠枝的 CI）。
+
+这篇里的观测不撤回：runner 取 ePrint 确实拿到 403 挑战页（换出口≠换通行证），YAML 块标量缩进坑也是真的。
+**撤掉的是用法，不是那次实验。** 那句"工作流不删"以本后记为废。

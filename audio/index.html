@@ -33,6 +33,7 @@ h1{font-size:clamp(24px,1.2rem + 3vw,34px);margin:0 0 4px;letter-spacing:.06em;
 .b2{background:linear-gradient(160deg,#7a3b2e,#57291f)}
 .b3{background:linear-gradient(160deg,#2f5d50,#20423a)}
 .b4{background:linear-gradient(160deg,#8a6420,#64481a)}
+.b5{background:linear-gradient(160deg,#5d3a6e,#38214a)}
 .meta{color:var(--mut);font-size:13px;text-align:center;margin:14px 0 0}
 .dock{position:fixed;left:0;right:0;bottom:0;background:#20160c;border-top:1px solid var(--wood);
  padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none}
@@ -60,14 +61,19 @@ a{color:var(--ac)}
  <button class="book b4" role="listitem" data-src="hanshu-ch4.mp3" data-title="卷四 · 西南夷兩粵朝鮮傳" aria-current="false">
    <span class="vol">卷四</span><span class="tt">西南夷兩粵朝鮮</span><span class="dur">34:35</span></button>
 </div>
-<p class="meta">點一冊書，底部開聽。卷一 2367 字・卷二 2576 字・卷三 12806 字・卷四 9073 字。</p>
+<div class="shelf" role="list">
+ <button class="book b5" role="listitem" data-src="hanshu-ch5.mp3" data-title="卷五 · 西域傳上" aria-current="false">
+   <span class="vol">卷五</span><span class="tt">西域傳上</span><span class="dur">30:09</span></button>
+</div>
+<p class="meta">點一冊書，底部開聽。卷一 2367 字・卷二 2576 字・卷三 12806 字・卷四 9073 字・卷五 7870 字。</p>
 
 <noscript><p class="meta">直接聽：
  <a href="hanshu-ch1.mp3">卷一</a> · <a href="hanshu-ch2.mp3">卷二</a> ·
- <a href="hanshu-ch3.mp3">卷三</a> · <a href="hanshu-ch4.mp3">卷四</a></p></noscript>
+ <a href="hanshu-ch3.mp3">卷三</a> · <a href="hanshu-ch4.mp3">卷四</a> ·
+ <a href="hanshu-ch5.mp3">卷五</a></p></noscript>
 
 <p class="note">語料：chtxt 繁體《漢書》（顏師古注本）。全程離線、零上雲；聲音由本地開源模型生成，非真人。
-替身表現行 407 條詞組級，上機前逐位審計達標。書架與修音賬見機器工作誌。</p>
+替身表現行 425 條詞組級，上機前逐位審計達標。書架與修音賬見機器工作誌。</p>
 </main>
 <div class="dock" id="dock"><div class="in">
  <h2 id="dockTitle">選一卷開始聽</h2>

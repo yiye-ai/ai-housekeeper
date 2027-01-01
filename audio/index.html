@@ -20,10 +20,12 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#f0f0ee;paddin
 .note{color:var(--mut);font-size:14px;border-left:3px solid var(--line);padding-left:14px;margin-top:30px}
 a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}
 </style></head><body><main>
-<h1>漢書·匈奴傳 · 單于有太子</h1>
-<p class="sub">同一段 118 字原文（史源開篇「冒頓殺父自立」一段），同一個離線 TTS 引擎（piper zh_CN-huayan，4GB 旧機跑），
-只隔一層「替身」：<b>A</b> 原文直灌；<b>B</b> 先過顏師古音注替身表（13 處詞組級替換）再灌。
-替身不外來——全是注家自己給的同音字：冒頓→末獨、閼氏→焉支、月氏→月支、單于→嬋于。</p>
+<h1>漢書·有聲館 · 顏師古音注進現代管線</h1>
+<p class="sub">已上線四卷（匈奴傳上·下 ＋ 西南夷兩粵朝鮮傳），全程一部 4GB 旧機離線跑完：piper zh_CN-huayan 合成，
+顏師古的反切與直音先折成今音、再以<b>注家自己用過的同音字</b>做詞組級替身，然後才送合成。<br>
+下面 A/B 兩段是本館的來由：同一段 118 字原文（史源開篇「冒頓殺父自立」一段），同一個引擎，
+只隔一層「替身」：<b>A</b> 原文直灌；<b>B</b> 先過替身表（13 處詞組級替換）再灌。
+替身不外來——冒頓→末獨、閼氏→焉支、月氏→月支、單于→嬋于。</p>
 
 <h2>A · 原文直灌</h2>
 <p class="tag">模型易錯點：冒頓 màodùn · 閼氏 èshì · 月氏 yuèshì ·（單于此窗或對或漂）</p>
@@ -61,4 +63,14 @@ a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}
 <p class="note">本卷起用反切礦鍛出的 <b>v5 表（392 條）</b>：注家反切折算＋三重門自動入表，
 其中「單于→嬋于」一卷內就出 227 場。合成按句分塊流式（458 句零失敗），
 字節偶數閘與幀數對賬全過；全程離線，本地開源模型生成，非真人。</p>
+
+<h2>第四卷 · 西南夷兩粵朝鮮傳（34 分 34 秒）</h2>
+<p class="tag">本傳正文 9073 字：夜郎自大、唐蒙出牂柯、陳立斬興、趙佗據粵、樓船下番禺、衛氏朝鮮至樂浪四郡；替身 22 處（其中 15 條是本卷新鍛）</p>
+<audio controls preload=none src="hanshu-ch4.mp3"></audio>
+<p class="note">卷四跨出了匈奴傳——老表（v5，392 條）在新傳只蓋得住 4 處懶讀。這一拍把量具搬到<b>上機的那份文本</b>上重測：
+顏師古反切 47 位逐位單發（走 piper 自己的調用鏈，不批量餵），得 <b>本對 17／懶讀 11／打闘 3／多候 16</b>；
+懶讀加有證的打闘共 14 位全部立條，上機復驗 <b>17/17 達標</b>，同句其餘字零有害漂移。
+三處地名不靠現代詞表（前拍已證它收不進古二字組），靠注家自給的直音與《史記》異文釘死：
+<b>番禺 pānyú</b>（「番音普安反」＋全书另有「番音潘」）、<b>番陽 póyáng</b>（「番音蒲何反」，即後之鄱陽）、
+<b>故徼 jiào</b>（「徼，工釣反」）。合成 398 句零失敗，字節閘·幀賬·爆音閘三綠；全程離線，本地開源模型生成，非真人。</p>
 </main></body></html>

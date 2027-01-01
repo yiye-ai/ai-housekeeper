@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>漢書试听 · 原文直灌 vs 替身修音</title>
+<style>
+:root{--fg:#1b1b1f;--mut:#6b6b76;--line:#e3e3e8;--bg:#fbfbf9;--ac:#2f5bd0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,"Segoe UI","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 22px 80px}
+h1{font-size:26px;line-height:1.35;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 26px}
+h2{font-size:18px;margin:34px 0 10px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+audio{width:100%;margin:6px 0 2px}
+.tag{display:inline-block;font-size:13px;color:#3a3a44;background:#fff;
+ border:1px solid var(--line);border-radius:999px;padding:2px 12px;margin-bottom:2px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:14px 0}
+td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500;font-size:13px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#f0f0ee;padding:1px 5px;border-radius:4px;font-size:14px}
+.note{color:var(--mut);font-size:14px;border-left:3px solid var(--line);padding-left:14px;margin-top:30px}
+a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}
+</style></head><body><main>
+<h1>漢書·匈奴傳 · 單于有太子</h1>
+<p class="sub">同一段 118 字原文（史源開篇「冒頓殺父自立」一段），同一個離線 TTS 引擎（piper zh_CN-huayan，4GB 旧機跑），
+只隔一層「替身」：<b>A</b> 原文直灌；<b>B</b> 先過顏師古音注替身表（13 處詞組級替換）再灌。
+替身不外來——全是注家自己給的同音字：冒頓→末獨、閼氏→焉支、月氏→月支、單于→嬋于。</p>
+
+<h2>A · 原文直灌</h2>
+<p class="tag">模型易錯點：冒頓 màodùn · 閼氏 èshì · 月氏 yuèshì ·（單于此窗或對或漂）</p>
+<audio controls preload=metadata src="hanshu-aud-raw.wav"></audio>
+
+<h2>B · 替身修音</h2>
+<p class="tag">按漢書音注強讀：mòdú · yānzhī · yuèzhī · chán-yú</p>
+<audio controls preload=metadata src="hanshu-aud-sub.wav"></audio>
+
+<h2>對照表（聽點即此四詞）</h2>
+<table>
+<tr><th>詞</th><th>顏注原文</th><th>直灌常讀</th><th>替身後</th></tr>
+<tr><td>冒頓（單于太子名）</td><td>「冒音墨，頓音毒」</td><td>mào dùn ✗</td><td>mò dú ✓（段內 8 處）</td></tr>
+<tr><td>閼氏（單于正妻號）</td><td>蘇林曰「音焉支」</td><td>è shì ✗</td><td>yān zhī ✓</td></tr>
+<tr><td>月氏（族名）</td><td>「氏音支」</td><td>yuè shì ✗</td><td>yuè zhī ✓（3 處）</td></tr>
+<tr><td>單于</td><td>「單于音孱于」</td><td>dān / shān / chán 隨切句漂</td><td>chán yú ✓（與分段無關）</td></tr>
+</table>
+
+<p class="note">替身表現為 26 條詞組級（每條可帶左右文閘門，防「姓氏」被讀成「姓支」一類誤傷），
+對全書正文預演共修 1025 處；審計與駁回記錄在機器工作誌（探索筆記 01-01 條）。
+語料：ctexht 繁體《漢書》；全程离线零上雲，聲音由本地開源模型生成，非真人。</p>
+</main></body></html>

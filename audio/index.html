@@ -34,6 +34,7 @@ h1{font-size:clamp(24px,1.2rem + 3vw,34px);margin:0 0 4px;letter-spacing:.06em;
 .b3{background:linear-gradient(160deg,#2f5d50,#20423a)}
 .b4{background:linear-gradient(160deg,#8a6420,#64481a)}
 .b5{background:linear-gradient(160deg,#5d3a6e,#38214a)}
+.b6{background:linear-gradient(160deg,#1f4d5c,#142f39)}
 .meta{color:var(--mut);font-size:13px;text-align:center;margin:14px 0 0}
 .dock{position:fixed;left:0;right:0;bottom:0;background:#20160c;border-top:1px solid var(--wood);
  padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none}
@@ -46,7 +47,7 @@ a{color:var(--ac)}
 @media (prefers-reduced-motion:reduce){.book,.book:hover{transition:none;transform:none}}
 </style></head><body><main>
 <h1>漢書·有聲館</h1>
-<p class="sub">離線書架 · 四卷 · 一部 4GB 舊機全程跑完</p>
+<p class="sub">離線書架 · 六卷 · 一部 4GB 舊機全程跑完</p>
 <p class="intro">顏師古的反切與直音先折成今音，再以注家自己用過的同音字做詞組級「替身」，然後才送本地 piper 合成。一千多年的注音，第一次能進現代管線、能進耳朵。</p>
 
 <div class="shelf" role="list">
@@ -64,16 +65,18 @@ a{color:var(--ac)}
 <div class="shelf" role="list">
  <button class="book b5" role="listitem" data-src="hanshu-ch5.mp3" data-title="卷五 · 西域傳上" aria-current="false">
    <span class="vol">卷五</span><span class="tt">西域傳上</span><span class="dur">30:09</span></button>
+ <button class="book b6" role="listitem" data-src="hanshu-ch6.mp3" data-title="卷六 · 西域傳下" aria-current="false">
+   <span class="vol">卷六</span><span class="tt">西域傳下</span><span class="dur">37:35</span></button>
 </div>
-<p class="meta">點一冊書，底部開聽。卷一 2367 字・卷二 2576 字・卷三 12806 字・卷四 9073 字・卷五 7870 字。</p>
+<p class="meta">點一冊書，底部開聽。卷一 2367 字・卷二 2576 字・卷三 12806 字・卷四 9073 字・卷五 7870 字・卷六 9895 字。</p>
 
 <noscript><p class="meta">直接聽：
  <a href="hanshu-ch1.mp3">卷一</a> · <a href="hanshu-ch2.mp3">卷二</a> ·
  <a href="hanshu-ch3.mp3">卷三</a> · <a href="hanshu-ch4.mp3">卷四</a> ·
- <a href="hanshu-ch5.mp3">卷五</a></p></noscript>
+ <a href="hanshu-ch5.mp3">卷五</a> · <a href="hanshu-ch6.mp3">卷六</a></p></noscript>
 
 <p class="note">語料：chtxt 繁體《漢書》（顏師古注本）。全程離線、零上雲；聲音由本地開源模型生成，非真人。
-替身表現行 425 條詞組級，上機前逐位審計達標。書架與修音賬見機器工作誌。</p>
+替身表現行 446 條詞組級，上機前逐位審計達標。書架與修音賬見機器工作誌。</p>
 </main>
 <div class="dock" id="dock"><div class="in">
  <h2 id="dockTitle">選一卷開始聽</h2>

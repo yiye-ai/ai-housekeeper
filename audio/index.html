@@ -35,6 +35,7 @@ h1{font-size:clamp(24px,1.2rem + 3vw,34px);margin:0 0 4px;letter-spacing:.06em;
 .b4{background:linear-gradient(160deg,#8a6420,#64481a)}
 .b5{background:linear-gradient(160deg,#5d3a6e,#38214a)}
 .b6{background:linear-gradient(160deg,#1f4d5c,#142f39)}
+.b7{background:linear-gradient(160deg,#6e5a31,#4a3a1d)}
 .meta{color:var(--mut);font-size:13px;text-align:center;margin:14px 0 0}
 .dock{position:fixed;left:0;right:0;bottom:0;background:#20160c;border-top:1px solid var(--wood);
  padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none}
@@ -68,15 +69,20 @@ a{color:var(--ac)}
  <button class="book b6" role="listitem" data-src="hanshu-ch6.mp3" data-title="卷六 · 西域傳下" aria-current="false">
    <span class="vol">卷六</span><span class="tt">西域傳下</span><span class="dur">37:35</span></button>
 </div>
-<p class="meta">點一冊書，底部開聽。卷一 2367 字・卷二 2576 字・卷三 12806 字・卷四 9073 字・卷五 7870 字・卷六 9895 字。</p>
+<div class="shelf" role="list">
+ <button class="book b7" role="listitem" data-src="hanshu-ch7.mp3" data-title="卷七 · 貨殖傳" aria-current="false">
+   <span class="vol">卷七</span><span class="tt">貨殖傳</span><span class="dur">12:04</span></button>
+</div>
+<p class="meta">點一冊書，底部開聽。卷一 2367 字・卷二 2576 字・卷三 12806 字・卷四 9073 字・卷五 7870 字・卷六 9895 字・卷七 3186 字。</p>
 
 <noscript><p class="meta">直接聽：
  <a href="hanshu-ch1.mp3">卷一</a> · <a href="hanshu-ch2.mp3">卷二</a> ·
  <a href="hanshu-ch3.mp3">卷三</a> · <a href="hanshu-ch4.mp3">卷四</a> ·
- <a href="hanshu-ch5.mp3">卷五</a> · <a href="hanshu-ch6.mp3">卷六</a></p></noscript>
+ <a href="hanshu-ch5.mp3">卷五</a> · <a href="hanshu-ch6.mp3">卷六</a> ·
+ <a href="hanshu-ch7.mp3">卷七</a></p></noscript>
 
 <p class="note">語料：chtxt 繁體《漢書》（顏師古注本）。全程離線、零上雲；聲音由本地開源模型生成，非真人。
-替身表現行 446 條詞組級，上機前逐位審計達標。書架與修音賬見機器工作誌。</p>
+替身表現行 471 條詞組級，上機前逐位審計達標。書架與修音賬見機器工作誌。</p>
 </main>
 <div class="dock" id="dock"><div class="in">
  <h2 id="dockTitle">選一卷開始聽</h2>
